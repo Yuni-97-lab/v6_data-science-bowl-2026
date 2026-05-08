@@ -1,0 +1,13 @@
+# Python 3.9+ / CUDA 12.4 GPU 환경 기준
+# CPU만 있을 경우 아래 줄 제거하면 CPU 빌드 설치
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+numpy>=1.23,<2.0
+pandas>=1.5,<3.0
+torch>=2.0
+torchvision>=0.15
+cellpose>=4.0
+opencv-python>=4.7
+scikit-image>=0.21
+scipy>=1.10
+tqdm>=4.64

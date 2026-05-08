@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Kaggle data (download from Kaggle directly — too large for git)
+stage1_train/
+stage1_train.zip
+stage1_test/
+stage1_test.zip
+stage1_train_labels.csv/
+stage1_train_labels.csv.zip
+stage1_solution.csv/
+stage1_solution.csv.zip
+stage1_sample_submission.csv/
+stage1_sample_submission.csv.zip
+stage2_test_final/
+stage2_test_final.zip
+stage2_sample_submission_final.csv/
+stage2_sample_submission_final.csv.zip
+
+# Model weights / outputs (heavy + reproducible)
+nuclei_seg/weights/
+nuclei_seg/predictions/*.log
+nuclei_seg/predictions/submission*.csv
+nuclei_seg/predictions/*_submission.csv
+!nuclei_seg/predictions/hp_grid.csv
+!nuclei_seg/predictions/v6_per_image.csv
+!nuclei_seg/predictions/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.claude/
+
+# Temporary
+*.tmp
+*.bak
+*~

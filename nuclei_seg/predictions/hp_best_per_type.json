@@ -1,0 +1,20 @@
+{
+  "fluorescent_dark": {
+    "flow_threshold": 0.2,
+    "cellprob_threshold": 0.0,
+    "mAP": 0.6690629411288846,
+    "baseline_mAP": 0.6623350845328789
+  },
+  "fluorescent_inv": {
+    "flow_threshold": 0.6,
+    "cellprob_threshold": -1.0,
+    "mAP": 0.4755233594506817,
+    "baseline_mAP": 0.4730108309230962
+  },
+  "h_and_e": {
+    "flow_threshold": 0.4,
+    "cellprob_threshold": 0.0,
+    "mAP": 0.5342448521061776,
+    "baseline_mAP": 0.5342448521061776
+  }
+}
